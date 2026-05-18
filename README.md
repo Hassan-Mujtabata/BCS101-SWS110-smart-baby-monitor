@@ -1,5 +1,4 @@
 # BCS101-SWS110-smart-baby-monitor
-# BCS101-SWS110-smart-baby-monitor
 
 MicroPython application for a smart baby care monitor using an ESP32, developed as a group project for BCS 101 / SWS 110 - Elements of Computing / Programming I.
 
